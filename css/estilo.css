@@ -1,80 +1,159 @@
+/* Importar a fonte Poppins do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* Reset e estilo base */
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Poppins', Arial, sans-serif;
     margin: 0;
     padding: 0;
+    background-color: #0F0F0F; /* Fundo escuro */
+    color: #FBFBFB; /* Texto principal */
 }
 
+/* MENU ESTILIZADO */
 .menu {
-    background-color: #007BFF;
-    padding: 15px;
+    background-color: #292929; /* Tom levemente mais claro que o fundo */
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
-.menu ul {
-    list-style-type: none;
+.menu-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.menu-logo {
+    font-size: 1.5em;
+    font-weight: 700;
+    color: #FBFBFB;
+}
+
+.menu-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
     margin: 0;
     padding: 0;
-    display: flex;
-    gap: 20px;
 }
 
-.menu ul li {
-    display: inline;
-}
-
-.menu ul li a {
-    color: white;
+.menu-links li a {
+    color: #FBFBFB;
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 500;
+    font-size: 1em;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-.menu ul li a:hover {
-    text-decoration: underline;
+.menu-links li a:hover {
+    background-color: #FBFBFB;
+    color: #0F0F0F;
 }
 
+/* Conteúdo principal */
 .container {
-    padding: 20px;
+    padding: 40px;
+    background-color: #0F0F0F;
+    min-height: 100vh;
 }
 
+/* Tabela */
 table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
+    background-color: #1A1A1A;
+    color: #FBFBFB;
+    border-radius: 8px;
+    overflow: hidden;
 }
 
 table, th, td {
-    border: 1px solid #ddd;
+    border: 1px solid #716969;
 }
+
 th, td {
     padding: 12px;
     text-align: left;
 }
 
 th {
-    background-color: #f2f2f2;
+    background-color: #0F0F0F;
+    font-weight: 600;
 }
 
+/* Inputs e Selects */
 input[type="text"], input[type="date"], select {
     width: 100%;
-    padding: 8px;
-    margin: 8px 0;
+    padding: 10px;
+    margin: 10px 0;
     box-sizing: border-box;
-}   
+    background-color: #0F0F0F;
+    color: #FBFBFB;
+    border: 1px solid #716969;
+    border-radius: 4px;
+    font-family: 'Poppins', sans-serif;
+}
 
+input[type="text"]:focus,
+input[type="date"]:focus,
+select:focus {
+    border-color: #FBFBFB;
+    outline: none;
+}
+
+input[type="number"] {
+    width: 100px;
+    padding: 10px;
+    margin: 10px 0;
+    box-sizing: border-box;
+    background-color: #0F0F0F;
+    color: #FBFBFB;
+    border: 1px solid #716969;
+    border-radius: 4px;
+    font-family: 'Poppins', sans-serif;
+}
+
+input[type="text"]::placeholder {
+    color: #716969;
+}
+
+/* Botão */
 button {
-    background-color: #28a745;
-    color: white;
-    padding: 10px 15px;
+    background-color: #FBFBFB;
+    color: #0F0F0F;
+    padding: 10px 20px;
     border: none;
+    border-radius: 4px;
+    font-weight: 600;
     cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-family: 'Poppins', sans-serif;
 }
 
 button:hover {
-    background-color: #218838;
+    background-color: #716969;
+    color: #FBFBFB;
 }
 
+/* Links */
 a {
     display: inline-block;
     margin-top: 15px;
-    color: #007BFF;
+    color: #FBFBFB;
     text-decoration: none;
+    transition: color 0.3s ease;
+    font-weight: 600;
+}
+
+a:hover {
+    color: #716969; /* Cinza no hover para suavizar */
 }
